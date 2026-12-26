@@ -1,0 +1,721 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #c4d8ec;
+  color: #333333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 60px 0;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #212529;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+/* ===== Navbar theme toggle ===== */
+.nav-links {
+  align-items: center;
+}
+
+.theme-toggle {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+  color: rgba(255, 255, 255, 0.75);
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 4px 12px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.theme-toggle:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* ---------- Hero ---------- */
+.hero-section {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a4b9c 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 90px 0;
+}
+
+.hero-section h1 {
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+
+.hero-section .subtitle {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  opacity: 0.95;
+}
+
+.hero-section .description {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 25px;
+}
+
+
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+  margin: 5px;
+}
+
+.btn-outline-light {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #0d6efd;
+}
+
+.btn-outline-dark {
+  border: 2px solid #212529;
+  color: #212529;
+  background: transparent;
+}
+
+.btn-outline-dark:hover {
+  background-color: #212529;
+  color: #ffffff;
+}
+
+/* ---------- Section titles ---------- */
+.section-title {
+  display: inline-block;
+  padding: 8px 22px;
+  border-radius: 8px;
+  font-size: 2rem;
+  margin: 15px 0 37px;
+  background-color: #3b028c;
+  color: #ffffff;
+}
+
+/* ---------- About ---------- */
+.about-heading {
+  font-size: 2rem;
+  margin: 1rem 0 15px;
+  display: inline-flex;
+  cursor: pointer;
+  color: #212529;
+}
+
+.about-text .lead {
+  font-size: 1.35rem;
+  color: #212325;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  color: #2f3b48;
+}
+
+.about-text a {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+/* ---------- Education ---------- */
+#education {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.education-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.education-card h3 {
+  background-color: #3b028c;
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 1.15rem;
+}
+
+.edu-item {
+  margin-bottom: 15px;
+}
+
+.edu-item:last-child {
+  margin-bottom: 0;
+}
+
+.edu-item strong {
+  display: block;
+  color: #212529;
+}
+
+.edu-item span {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+/* ---------- Skills ---------- */
+.bg-white {
+  background-color: #ffffff;
+}
+
+.skills-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.badge-blue {
+  background-color: #5b82b8;
+  color: #ffffff;
+}
+
+.badge-dark {
+  background-color: #212529;
+  color: #ffffff;
+}
+
+.badge-gray {
+  background-color: #6c757d;
+  color: #ffffff;
+}
+
+/* ---------- Projects ---------- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background-color: rgb(123, 173, 243);
+  border-radius: 8px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.tag-purple {
+  background-color: rgb(91, 4, 220);
+  color: #ffffff;
+}
+
+.project-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #212529;
+}
+
+.project-card p {
+  color: #2f3b48;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.tech-stack {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tech-pill {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #495057;
+}
+
+/* ---------- Contact ---------- */
+.contact-section {
+  text-align: center;
+}
+
+.contact-email {
+  margin-bottom: 15px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #13171b;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.875rem;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .navbar .container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-section {
+    padding: 60px 0;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 40px 0;
+  }
+}
+
+/* =====================================================
+   NEW RULES (added for phase 1 requirements)
+   Everything above this line is your original CSS.
+   ===================================================== */
+
+/* lists used as skills / tech pills: remove bullets */
+.skills-flex,
+.tech-stack,
+.edu-list,
+.quick-facts ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Page header (pages 2-4) ---------- */
+.page-hero {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a4b9c 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.page-hero h1 {
+  font-size: 2.2rem;
+}
+
+/* ---------- Active nav link ---------- */
+.nav-links a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* ---------- Home: about + aside ---------- */
+.about-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.profile-img {
+  width: 180px;
+  border-radius: 50%;
+  margin-top: 20px;
+  border: 4px solid #3b028c;
+}
+
+.quick-facts {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 6px solid #3b028c;
+}
+
+.quick-facts h3 {
+  margin-bottom: 10px;
+  color: #212529;
+}
+
+.quick-facts li {
+  padding: 6px 0;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 0.95rem;
+}
+
+.quick-facts li:last-child {
+  border-bottom: none;
+}
+
+mark {
+  background-color: #ffe27a;
+  padding: 0 4px;
+}
+
+#intro-video {
+  text-align: center;
+}
+
+video {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* ---------- Education photos ---------- */
+.edu-photo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0;
+}
+
+.edu-photo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* ---------- Table ---------- */
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+caption {
+  font-weight: 700;
+  padding: 8px;
+  color: #212529;
+}
+
+th,
+td {
+  border: 1px solid #dee2e6;
+  padding: 10px;
+  text-align: left;
+}
+
+thead tr:first-child th {
+  background-color: #3b028c;
+  color: #ffffff;
+  text-align: center;
+}
+
+thead tr:nth-child(2) th {
+  background-color: #e9ecef;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+  background-color: #dbe7fb;
+}
+
+td[rowspan] {
+  font-weight: 700;
+  background-color: #e9ecef;
+  vertical-align: middle;
+}
+
+/* ---------- Projects images ---------- */
+.project-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* ---------- Form ---------- */
+.contact-form {
+  background-color: #ffffff;
+  max-width: 600px;
+  padding: 25px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="password"],
+.contact-form input[type="number"],
+.contact-form input[type="date"],
+.contact-form select,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #adb5bd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  width: 100%;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #3b028c;
+  box-shadow: 0 0 0 3px rgba(59, 2, 140, 0.2);
+}
+
+.contact-form fieldset {
+  border: 1px solid #adb5bd;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-top: 8px;
+}
+
+.contact-form fieldset label,
+.check-label {
+  font-weight: 400;
+  display: block;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  margin: 15px 0 0;
+}
+
+
+
+/* ===== Dark mode (all sections) ===== */
+body.dark {
+  background-color: #1e0630;
+  color: #e9ecef;
+}
+
+/* Hero, small page headers, education section: dark purple */
+body.dark .hero-section,
+body.dark .page-hero,
+body.dark #education {
+  background: linear-gradient(135deg, #3d0a5c 0%, #1e0630 100%);
+}
+
+/* Titles and text */
+body.dark .about-heading,
+body.dark .about-text .lead,
+body.dark .about-text p,
+body.dark .edu-item strong,
+body.dark .edu-item h3,
+body.dark .edu-item p,
+body.dark .edu-item li,
+body.dark .edu-item span,
+body.dark .quick-facts h3,
+body.dark .quick-facts li,
+body.dark .project-card h3,
+body.dark .project-card p,
+body.dark .contact-email,
+body.dark caption {
+  color: #e9ecef;
+}
+
+/* White cards and sections become dark purple */
+body.dark .education-card,
+body.dark .quick-facts,
+body.dark .bg-white,
+body.dark .contact-form {
+  background-color: #2a0b40;
+  color: #e9ecef;
+}
+
+body.dark .quick-facts li {
+  border-bottom-color: #4a2a63;
+}
+
+/* Project cards */
+body.dark .project-card {
+  background-color: #4a1670;
+}
+
+body.dark .tech-pill {
+  background-color: #2a0b40;
+  border-color: #6b3d8f;
+  color: #e9ecef;
+}
+
+/* Table */
+body.dark th,
+body.dark td {
+  border-color: #4a2a63;
+  color: #e9ecef;
+}
+
+body.dark thead tr:first-child th {
+  background-color: #6a1fa0;
+}
+
+body.dark thead tr:nth-child(2) th,
+body.dark td[rowspan] {
+  background-color: #3d1957;
+}
+
+body.dark tbody tr:nth-child(even) {
+  background-color: #33124a;
+}
+
+body.dark tbody tr:hover {
+  background-color: #4a1f66;
+}
+
+/* Form */
+body.dark .contact-form input[type="text"],
+body.dark .contact-form input[type="email"],
+body.dark .contact-form input[type="password"],
+body.dark .contact-form input[type="number"],
+body.dark .contact-form input[type="date"],
+body.dark .contact-form select,
+body.dark .contact-form textarea {
+  background-color: #1e0630;
+  color: #e9ecef;
+  border-color: #6b3d8f;
+}
+
+body.dark .contact-form fieldset {
+  border-color: #6b3d8f;
+}
+
+/* Outline buttons need light text on dark backgrounds */
+body.dark .btn-outline-dark {
+  color: #e9ecef;
+  border-color: #e9ecef;
+}
+
+body.dark .btn-outline-dark:hover {
+  background-color: #e9ecef;
+  color: #1e0630;
+}
+
+
+
+/* Footer */
+body.dark footer {
+  background-color: #12041c;
+}
+/* Saved messages */
+.message-list li {
+  background: #ffffff;
+  color: #212529;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+.message-list li strong,
+.message-list li p {
+  color: #212529;
+}
+.message-list li button {
+  color: #212529;
+  border-color: #212529;
+  background: transparent;
+}

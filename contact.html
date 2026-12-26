@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mohamed Hany by email, LinkedIn, GitHub or the message form.">
+  <meta name="author" content="Mohamed Hany">
+  <title>Contact | Mohamed Hany</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mohamed Hany</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="education.html">Education &amp; Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Get In Touch</h1>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section bg-white">
+      <div class="container">
+        <p class="contact-email">
+          Email: <strong><a href="mailto:mha0400076@Gu.edu.eg">mha0400076@Gu.edu.eg</a></strong>
+        </p>
+        <div class="btn-group">
+          <a href="https://www.linkedin.com/in/mohamed-hany-427b76409/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">LinkedIn</a>
+          <a href="https://github.com/mhmdhany222" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Github</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="message">
+      <div class="container">
+        <h2 class="section-title">Send Me a Message</h2>
+        <form action="#" method="post" class="contact-form">
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Choose a password Min 8 Char">
+
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="1" max="120">
+
+          <label for="date">Preferred contact date</label>
+          <input type="date" id="date" name="date">
+
+          <fieldset>
+            <legend>Reason for contacting</legend>
+            <label><input type="radio" name="reason" value="job"> Job opportunity</label>
+            <label><input type="radio" name="reason" value="project"> Project</label>
+            <label><input type="radio" name="reason" value="question"> Question</label>
+          </fieldset>
+
+          <label for="source">How did you find me?</label>
+          <select id="source" name="source">
+            <option value="linkedin">LinkedIn</option>
+            <option value="github">GitHub</option>
+            <option value="friend">A friend</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label class="check-label"><input type="checkbox" name="subscribe" value="yes"> Send me updates</label>
+
+          <label for="message-text">Message</label>
+          <textarea id="message-text" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+          <button type="submit" class="btn btn-outline-dark">Send Message</button>
+
+          <template id="message-template">
+          <li>
+        <strong class="msg-title"></strong>
+        <p class="msg-text"></p>
+        <button class="done-btn btn btn-outline-dark">Mark done</button>
+        <button class="delete-btn btn btn-outline-dark">Delete</button>
+              </li>
+          </template>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mohamed Hany Portfolio.</p>
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
